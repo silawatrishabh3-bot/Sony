@@ -42,6 +42,7 @@
             font-weight: 700;
             letter-spacing: 8px;
             background: linear-gradient(135deg, #fff, #999);
+             background-clip: text; 
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             cursor: pointer;
@@ -145,6 +146,7 @@
             font-weight: 800;
             margin-bottom: 1.5rem;
             background: linear-gradient(135deg, #fff 0%, #00d4ff 100%);
+             background-clip: text; 
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             animation: fadeInUp 1s ease;
@@ -226,8 +228,10 @@
             font-weight: 700;
             margin-bottom: 1rem;
             background: linear-gradient(135deg, #fff, #666);
-            -webkit-background-clip: text;
+            /* -webkit-background-clip: text; */
+            background-clip: text; 
             -webkit-text-fill-color: transparent;
+             -webkit-background-clip: text;
         }
 
         .section-subtitle {
